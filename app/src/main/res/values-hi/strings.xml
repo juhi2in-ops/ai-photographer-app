@@ -5,4 +5,19 @@
     <string name="grant_camera">कैमरा चालू करें</string>
     <string name="device_tier_full">यह फ़ोन पूरा मैनुअल कंट्रोल सपोर्ट करता है</string>
     <string name="device_tier_guided">यह फ़ोन गाइडेड मोड इस्तेमाल करेगा</string>
+    <string name="auto">ऑटो</string>
+    <string name="control_iso">ISO</string>
+    <string name="control_shutter">शटर</string>
+    <string name="control_focus">फ़ोकस</string>
+    <string name="control_wb">WB</string>
+    <string name="control_zoom">ज़ूम</string>
+    <string name="wb_daylight">धूप</string>
+    <string name="wb_cloudy">बादल</string>
+    <string name="wb_shade">छाँव</string>
+    <string name="wb_incandescent">बल्ब की रोशनी</string>
+    <string name="wb_fluorescent">ट्यूबलाइट</string>
+    <string name="take_photo">फ़ोटो लें</string>
+    <string name="photo_saved">फ़ोटो सेव हो गई</string>
+    <string name="photo_saved_raw">फ़ोटो RAW (DNG) के साथ सेव हो गई</string>
+    <string name="capture_failed">फ़ोटो नहीं ली जा सकी</string>
 </resources>
