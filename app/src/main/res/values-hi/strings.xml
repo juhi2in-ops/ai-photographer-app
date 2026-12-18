@@ -1,0 +1,8 @@
+<resources>
+    <!-- Hindi strings: have a native speaker review before release. -->
+    <string name="app_name">रियल फ़ोटो स्टूडियो</string>
+    <string name="camera_permission_rationale">आपका फ़ोटोशूट कराने के लिए रियल फ़ोटो स्टूडियो को कैमरे की ज़रूरत है। फ़ोटो आपके फ़ोन पर ही रहती हैं।</string>
+    <string name="grant_camera">कैमरा चालू करें</string>
+    <string name="device_tier_full">यह फ़ोन पूरा मैनुअल कंट्रोल सपोर्ट करता है</string>
+    <string name="device_tier_guided">यह फ़ोन गाइडेड मोड इस्तेमाल करेगा</string>
+</resources>

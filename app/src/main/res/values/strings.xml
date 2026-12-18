@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Real Photo Studio</string>
+    <string name="camera_permission_rationale">Real Photo Studio needs the camera to direct your photoshoot. Photos stay on your phone.</string>
+    <string name="grant_camera">Allow camera</string>
+    <string name="device_tier_full">This phone supports full manual control</string>
+    <string name="device_tier_guided">This phone uses guided mode</string>
+</resources>
