@@ -1,7 +1,7 @@
 # One place for every version. Dependabot opens PRs to bump these.
 # Android Studio may offer newer versions on first sync: accepting them is fine.
 [versions]
-agp = "8.13.0"
+agp = "9.5.3"
 kotlin = "2.2.20"
 coreKtx = "1.17.0"
 lifecycle = "2.9.4"
