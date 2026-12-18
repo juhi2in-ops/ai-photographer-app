@@ -12,6 +12,8 @@ data class CameraCapabilities(
     val maxIso: Int,
     val minExposureNs: Long,
     val maxExposureNs: Long,
+    /** Closest focus in diopters (1 / metres). 0 means fixed focus: no manual focus slider. */
+    val minFocusDiopters: Float = 0f,
 )
 
 /** PRD "Device check": LEGACY or LIMITED phones get guided mode instead of full manual control. */

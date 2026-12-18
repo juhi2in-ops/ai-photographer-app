@@ -39,6 +39,7 @@ object DeviceCapabilityReader {
             maxIso = isoRange?.upper ?: 800,
             minExposureNs = exposureRange?.lower ?: 100_000L,
             maxExposureNs = exposureRange?.upper ?: 100_000_000L,
+            minFocusDiopters = c.get(CameraCharacteristics.LENS_INFO_MINIMUM_FOCUS_DISTANCE) ?: 0f,
         )
     }
 }

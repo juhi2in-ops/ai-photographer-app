@@ -17,11 +17,15 @@ Sources for each phase: `docs/RESOURCES.md`.
 - [ ] Install Android Studio on Windows, clone, open, sync, run on your phone
 - [ ] Screen shows the live camera and "full manual control" or "guided mode"
 
-## Phase 2: Camera core (weeks 2–4)
-- [ ] `CameraController` interface; CameraX for preview, Camera2 interop only for manual controls (one file)
-- [ ] Manual ISO, shutter, focus distance, white balance, zoom sliders (FULL_MANUAL phones only)
-- [ ] JPEG capture saved to MediaStore; RAW/DNG on phones that report RAW
-- [ ] Guided-mode phones show auto controls only and never crash
+## Phase 2: Camera core (weeks 2–4): **code done, needs phone testing**
+- [x] `CameraController` interface; CameraX for preview, Camera2 interop only for manual controls (`CameraXController.kt`)
+- [x] Manual ISO, shutter (up to 1 s for now), focus distance, white balance presets, zoom (FULL_MANUAL phones; zoom for all)
+- [x] JPEG capture saved to Pictures/RealPhotoStudio; RAW (DNG) alongside on phones that support it
+- [x] Guided-mode phones show zoom only
+- [x] Slider steps, labels and "ISO + shutter go manual together" rule unit-tested in `core-logic`
+- [ ] On a phone: each slider visibly changes the preview, and the saved photo matches it
+- [ ] On a phone: "Photo saved with RAW (DNG)" appears on RAW phones; the DNG opens in Google Photos or Lightroom
+- [ ] A guided-mode phone (ask a friend with a budget phone) shows zoom only and never crashes
 - [ ] Tested on at least 3 phones from different makers
 
 ## Phase 3: Scene engine + moon mode (weeks 5–7)
